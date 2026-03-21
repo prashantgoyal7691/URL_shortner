@@ -109,7 +109,7 @@ button {
 }
 
 button:hover {
-    background: linear-gradient(90deg, #2a5298, #1e3c72);
+    background: linear-gradient(90deg, #dc2427, #7bcbbf);
     transform: translateY(-3px);
     box-shadow: 0 6px 20px rgba(42, 82, 152, 0.8);
 }
